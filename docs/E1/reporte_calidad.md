@@ -1,6 +1,6 @@
 # Reporte automático de calidad · E1
 
-Generado por `src/pipeline.py` el 2026-12-03T21:25:15+00:00 (UTC). No editar a mano: se regenera en cada corrida.
+Generado por `src/pipeline.py` el 2026-12-04T10:58:35+00:00 (UTC). No editar a mano: se regenera en cada corrida.
 
 ## Flujo de registros
 

@@ -158,3 +158,6 @@ capturado_utc,fuente,periodo,registros,estado,detalle
 2026-12-03T21:25:08+00:00,sniim_limon,2026-12,34,ok,
 2026-12-03T21:25:12+00:00,frankfurter_usdmxn,2022-01-01..2026-12-03,1261,ok,
 2026-12-03T21:25:18+00:00,osm_centrales,catalogo,0,ok,
+2026-12-04T10:58:29+00:00,sniim_limon,2026-12,34,ok,
+2026-12-04T10:58:33+00:00,frankfurter_usdmxn,2022-01-01..2026-12-04,1261,ok,
+2026-12-04T10:58:37+00:00,osm_centrales,catalogo,0,ok,
