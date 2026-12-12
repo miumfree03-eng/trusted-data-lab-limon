@@ -1,17 +1,17 @@
 # Reporte automático de calidad · E1
 
-Generado por `src/pipeline.py` el 2026-12-11T11:28:24+00:00 (UTC). No editar a mano: se regenera en cada corrida.
+Generado por `src/pipeline.py` el 2026-12-12T11:45:54+00:00 (UTC). No editar a mano: se regenera en cada corrida.
 
 ## Flujo de registros
 
 | Etapa | Registros |
 |---|---|
-| Bronce SNIIM (crudo) | 17,690 |
+| Bronce SNIIM (crudo) | 17,702 |
 | Rechazados al tipificar (fecha, número o duplicado) | 0 |
 | Rechazados por la puerta de calidad (Pandera) | 0 |
-| **Plata (válidos)** | **17,690** |
+| **Plata (válidos)** | **17,702** |
 | En cuarentena (esta corrida) | 0 |
-| Tipo de cambio: días hábiles publicados → días calendario | 1,266 → 1,806 (540 imputados por arrastre) |
+| Tipo de cambio: días hábiles publicados → días calendario | 1,267 → 1,807 (540 imputados por arrastre) |
 
 Los datos reales del SNIIM de esta corrida no tuvieron registros inválidos. Que la puerta sí detiene datos corruptos se comprueba en cada corrida con `tests/test_puerta_calidad.py`, que inyecta 8 registros dañados (fecha imposible, texto en precio, duplicado, mín > máx, frecuente fuera de rango, precio negativo, precio implausible y región desconocida) y verifica que los 8 lleguen a cuarentena con su motivo.
 
@@ -53,5 +53,5 @@ El valor original se conserva en `precio_frec_original` y la marca en `atipico_z
 
 ## Reducción
 
-- Plata: 17,690 registros diarios → Oro por central: 2,580 filas semana × central → Oro nacional: 258 semanas.
+- Plata: 17,702 registros diarios → Oro por central: 2,580 filas semana × central → Oro nacional: 258 semanas.
 - Selección de variables en Oro: se quitan la URL de origen, la hora de captura y el texto libre de observaciones (que siguen en Plata para trazabilidad).

@@ -17589,103 +17589,115 @@ semana,central,id_registro,fecha,archivo_bronce,capturado_utc
 2026-11-23,Mercado de Abasto de Guadalajara,dcd00fe9a68692b9,2026-11-27,2026-11.csv,2026-12-02T17:20:05+00:00
 2026-11-30,"Central de Abasto de La Laguna, Torreon",cb3772d7c3af31de,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
 2026-11-30,"Central de Abasto de La Laguna, Torreon",220252f15c60d483,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",4a1e89a2fe6e688e,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",d4b0b146944314ef,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",c7d51bde5cf8bc98,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",070b283b40f80df6,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",aa1e111762918020,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",27c2b37736bc6602,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",cc2ff1df6a0a5ea2,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,"Central de Abasto de La Laguna, Torreon",23f29c4649b4339f,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",4a1e89a2fe6e688e,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",d4b0b146944314ef,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",c7d51bde5cf8bc98,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",070b283b40f80df6,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",aa1e111762918020,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",27c2b37736bc6602,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",cc2ff1df6a0a5ea2,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,"Central de Abasto de La Laguna, Torreon",23f29c4649b4339f,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
 2026-11-30,Centro Comercial Agropecuario de Aguascalientes,d4461363abf7cc42,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,Centro Comercial Agropecuario de Aguascalientes,74456eda2aade604,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro Comercial Agropecuario de Aguascalientes,cf08807984e6967d,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro Comercial Agropecuario de Aguascalientes,ed4479260850dd8b,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro Comercial Agropecuario de Aguascalientes,e994bb9641f49b5a,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,Centro Comercial Agropecuario de Aguascalientes,74456eda2aade604,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro Comercial Agropecuario de Aguascalientes,cf08807984e6967d,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro Comercial Agropecuario de Aguascalientes,ed4479260850dd8b,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro Comercial Agropecuario de Aguascalientes,e994bb9641f49b5a,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
 2026-11-30,Centro de Abasto de San Luis Potosi,87554c83a18874f2,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,Centro de Abasto de San Luis Potosi,3159904b481a2cf9,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Abasto de San Luis Potosi,545891e4efcc9a09,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Abasto de San Luis Potosi,91ce0ade0791e3e8,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Abasto de San Luis Potosi,b8fe5ed9613e95e3,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,Centro de Abasto de San Luis Potosi,3159904b481a2cf9,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Abasto de San Luis Potosi,545891e4efcc9a09,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Abasto de San Luis Potosi,91ce0ade0791e3e8,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Abasto de San Luis Potosi,b8fe5ed9613e95e3,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
 2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,64665e7433a5369f,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
 2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,dfae1ff0000fedca,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
 2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,abee5c129dbfb797,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,87e3dd1deef1a2dc,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,d13c4c2be0b9f650,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,13442c9613840d9f,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,a2e61849193f5ae7,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,c3bf305c857b6cc6,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,ce0f761ee5cbccb0,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,9a8f46b9362a58b0,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,3cb301d89e469141,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,3cc5db2e0422c9dc,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,4bbbe66c24d618d2,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,c439456a91494c16,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,f13a422973efb2e1,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centros de distribucion de Colima,7ffe30c45241e4e7,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Centros de distribucion de Colima,45e4b2bb9cfe5cfd,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,87e3dd1deef1a2dc,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,d13c4c2be0b9f650,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,13442c9613840d9f,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,a2e61849193f5ae7,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,c3bf305c857b6cc6,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,ce0f761ee5cbccb0,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,9a8f46b9362a58b0,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,3cb301d89e469141,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,3cc5db2e0422c9dc,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,4bbbe66c24d618d2,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,c439456a91494c16,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,f13a422973efb2e1,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centros de distribucion de Colima,7ffe30c45241e4e7,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Centros de distribucion de Colima,45e4b2bb9cfe5cfd,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
 2026-11-30,Mercado Felipe Angeles de Guadalajara,01b89e3fca838068,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,Mercado Felipe Angeles de Guadalajara,348e129a3b266ede,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado Felipe Angeles de Guadalajara,19fff8040ef2aacd,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado Felipe Angeles de Guadalajara,39c8342256992e5c,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado Felipe Angeles de Guadalajara,3cc13bb9f5e02143,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,Mercado Felipe Angeles de Guadalajara,348e129a3b266ede,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado Felipe Angeles de Guadalajara,19fff8040ef2aacd,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado Felipe Angeles de Guadalajara,39c8342256992e5c,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado Felipe Angeles de Guadalajara,3cc13bb9f5e02143,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
 2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,c49949443cc43c3d,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,03a3012a3da8b1fd,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,35607fc327f4a65e,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,fc76790d56a6bd6a,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,3f27d94300a3de82,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,03a3012a3da8b1fd,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,35607fc327f4a65e,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,fc76790d56a6bd6a,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,3f27d94300a3de82,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
 2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,980401f8b5dcedb5,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,c1cb9889e458de13,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,f75ca7b52857af4e,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,52dabc07a4b41872,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,ba248e6596bb3be5,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,c1cb9889e458de13,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,f75ca7b52857af4e,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,52dabc07a4b41872,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,ba248e6596bb3be5,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
 2026-11-30,Mercado de Abasto de Guadalajara,f1fd239f536f5649,2026-11-30,2026-11.csv,2026-12-02T17:20:05+00:00
-2026-11-30,Mercado de Abasto de Guadalajara,6553f723cf02e535,2026-12-01,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto de Guadalajara,9fef74b1b36c7140,2026-12-02,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto de Guadalajara,c941f7069a4f3420,2026-12-03,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-11-30,Mercado de Abasto de Guadalajara,ce63ea87893e1003,2026-12-04,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",b65646ed6ee8e526,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",4f21fe3a66c640f9,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",c154a58ec80c29b1,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",ba56ae421adc5354,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",c5bc9455ab774eac,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",55ccd33e8d1e05cf,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",49072f089b03d6a1,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,"Central de Abasto de La Laguna, Torreon",d9223f5315b498e5,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro Comercial Agropecuario de Aguascalientes,c63694d40ec13375,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro Comercial Agropecuario de Aguascalientes,47a2550889de5d18,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro Comercial Agropecuario de Aguascalientes,d2b4fa587fd6e676,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro Comercial Agropecuario de Aguascalientes,93d0dbe89398342f,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Abasto de San Luis Potosi,1c4e83b6db25cd6c,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Abasto de San Luis Potosi,6b2f3c99531b73c0,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Abasto de San Luis Potosi,7f7b2d9be4cf472c,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Abasto de San Luis Potosi,cae1712d816d0c93,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,82cde14146fd8f22,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,dc22cc3f16dd8fee,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,8644d65e0c24855b,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,262de79e9ffdb471,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,a271b9f98d1f5eb9,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,9fc63835eb8ce2cf,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,6c2d40a958a6880e,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,30ee744c65c91828,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,3f78fb25f02d5ea7,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,72c85d596e0d3ce7,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,efd7d552a1f8b6eb,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,92dfc973fd296a05,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Centros de distribucion de Colima,971fc30c250c56be,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado Felipe Angeles de Guadalajara,44ea9bcb4dbdea9b,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado Felipe Angeles de Guadalajara,ea5a6b5b5508f277,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado Felipe Angeles de Guadalajara,f23d4468ffdc92c6,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado Felipe Angeles de Guadalajara,9566cb9cfb974ab2,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,5805b31ef6e7d133,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,f5af5affa2bbc2d8,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,a6b23ec44edcd7a4,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,cd399e872cf8136d,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,24df9ed9a2d8f6d3,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,6994187db8c5ba04,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,195247d0eafefda0,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,fc5a296f82ebaa3a,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto de Guadalajara,d5ba12893c3a5e7c,2026-12-07,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto de Guadalajara,de80242baa90e0b4,2026-12-08,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto de Guadalajara,0b0c0d3fbb8498c0,2026-12-09,2026-12.csv,2026-12-11T11:28:17+00:00
-2026-12-07,Mercado de Abasto de Guadalajara,c7aab2cec1c9f13a,2026-12-10,2026-12.csv,2026-12-11T11:28:17+00:00
+2026-11-30,Mercado de Abasto de Guadalajara,6553f723cf02e535,2026-12-01,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto de Guadalajara,9fef74b1b36c7140,2026-12-02,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto de Guadalajara,c941f7069a4f3420,2026-12-03,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-11-30,Mercado de Abasto de Guadalajara,ce63ea87893e1003,2026-12-04,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",b65646ed6ee8e526,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",4f21fe3a66c640f9,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",c154a58ec80c29b1,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",ba56ae421adc5354,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",c5bc9455ab774eac,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",55ccd33e8d1e05cf,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",49072f089b03d6a1,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",d9223f5315b498e5,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",66d0651c9f6798c6,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,"Central de Abasto de La Laguna, Torreon",0b1cea31760d24a6,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro Comercial Agropecuario de Aguascalientes,c63694d40ec13375,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro Comercial Agropecuario de Aguascalientes,47a2550889de5d18,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro Comercial Agropecuario de Aguascalientes,d2b4fa587fd6e676,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro Comercial Agropecuario de Aguascalientes,93d0dbe89398342f,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro Comercial Agropecuario de Aguascalientes,9d8972b9fb92a3f2,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Abasto de San Luis Potosi,1c4e83b6db25cd6c,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Abasto de San Luis Potosi,6b2f3c99531b73c0,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Abasto de San Luis Potosi,7f7b2d9be4cf472c,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Abasto de San Luis Potosi,cae1712d816d0c93,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Abasto de San Luis Potosi,27758b7725c7bd96,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,82cde14146fd8f22,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,dc22cc3f16dd8fee,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,8644d65e0c24855b,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,262de79e9ffdb471,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,a271b9f98d1f5eb9,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,9fc63835eb8ce2cf,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,6c2d40a958a6880e,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,30ee744c65c91828,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,3f78fb25f02d5ea7,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,72c85d596e0d3ce7,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,efd7d552a1f8b6eb,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,92dfc973fd296a05,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,5b535625e7e8cf5c,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,d8683ee29d4a97be,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,9997e431bc69483b,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centros de distribucion de Colima,971fc30c250c56be,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Centros de distribucion de Colima,ed9e4fe261c01177,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado Felipe Angeles de Guadalajara,44ea9bcb4dbdea9b,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado Felipe Angeles de Guadalajara,ea5a6b5b5508f277,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado Felipe Angeles de Guadalajara,f23d4468ffdc92c6,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado Felipe Angeles de Guadalajara,9566cb9cfb974ab2,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado Felipe Angeles de Guadalajara,13b6c9f34ce75ec2,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,5805b31ef6e7d133,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,f5af5affa2bbc2d8,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,a6b23ec44edcd7a4,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,cd399e872cf8136d,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,38355c951f68b155,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,24df9ed9a2d8f6d3,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,6994187db8c5ba04,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,195247d0eafefda0,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,fc5a296f82ebaa3a,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,38d563499bbf7f76,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto de Guadalajara,d5ba12893c3a5e7c,2026-12-07,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto de Guadalajara,de80242baa90e0b4,2026-12-08,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto de Guadalajara,0b0c0d3fbb8498c0,2026-12-09,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto de Guadalajara,c7aab2cec1c9f13a,2026-12-10,2026-12.csv,2026-12-12T11:45:48+00:00
+2026-12-07,Mercado de Abasto de Guadalajara,e904c25d84bd5692,2026-12-11,2026-12.csv,2026-12-12T11:45:48+00:00

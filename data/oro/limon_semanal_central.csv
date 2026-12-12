@@ -2559,23 +2559,23 @@ semana,central,precio_frec_mediana,imputado,region,metodo_imputacion,usd_mxn,n_r
 2026-11-23,Mercado de Abasto Francisco I. Madero de Hermosillo,17.5,False,Norte,observado,19.4886,5,2026-11.csv,2026-12-02T17:20:05+00:00,2026-12-02T17:20:05+00:00,bronce/frankfurter_usdmxn/usdmxn.json
 2026-11-23,Mercado de Abasto de Guadalajara,21.67,False,Occidente,observado,19.4886,5,2026-11.csv,2026-12-02T17:20:05+00:00,2026-12-02T17:20:05+00:00,bronce/frankfurter_usdmxn/usdmxn.json
 2026-11-23,Union de Comerciantes de La Paz,17.58,True,Norte,interp/mediana_region,19.4886,0,,,,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,"Central de Abasto de La Laguna, Torreon",19.66,False,Norte,observado,19.708,10,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Centro Comercial Agropecuario de Aguascalientes,23.68,False,Centro-Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Centro de Abasto de San Luis Potosi,16.32,False,Centro-Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,21.5,False,Norte,observado,19.708,15,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Centros de distribucion de Colima,21.5,False,Occidente,observado,19.708,2,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Mercado Felipe Angeles de Guadalajara,16.0,False,Occidente,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,17.5,False,Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,18.5,False,Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-11-30,Mercado de Abasto de Guadalajara,25.0,False,Occidente,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,"Central de Abasto de La Laguna, Torreon",19.66,False,Norte,observado,19.708,10,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Centro Comercial Agropecuario de Aguascalientes,23.68,False,Centro-Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Centro de Abasto de San Luis Potosi,16.32,False,Centro-Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Centro de Distribucion y Abasto de Gomez Palacio,21.5,False,Norte,observado,19.708,15,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Centros de distribucion de Colima,21.5,False,Occidente,observado,19.708,2,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Mercado Felipe Angeles de Guadalajara,16.0,False,Occidente,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Mercado de Abasto Estrella de San Nicolas de los Garza,17.5,False,Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Mercado de Abasto Francisco I. Madero de Hermosillo,18.5,False,Norte,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-11-30,Mercado de Abasto de Guadalajara,25.0,False,Occidente,observado,19.708,5,2026-11.csv;2026-12.csv,2026-12-02T17:20:05+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
 2026-11-30,Union de Comerciantes de La Paz,19.08,True,Norte,interp/mediana_region,19.708,0,,,,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,"Central de Abasto de La Laguna, Torreon",21.0,False,Norte,observado,19.829,8,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Centro Comercial Agropecuario de Aguascalientes,23.68,False,Centro-Norte,observado,19.829,4,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Centro de Abasto de San Luis Potosi,20.26,False,Centro-Norte,observado,19.829,4,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,21.5,False,Norte,observado,19.829,12,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Centros de distribucion de Colima,22.0,False,Occidente,observado,19.829,1,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Mercado Felipe Angeles de Guadalajara,14.5,False,Occidente,observado,19.829,4,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,16.0,False,Norte,observado,19.829,4,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,20.0,False,Norte,observado,19.829,4,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Mercado de Abasto de Guadalajara,24.16,False,Occidente,observado,19.829,4,2026-12.csv,2026-12-11T11:28:17+00:00,2026-12-11T11:28:17+00:00,bronce/frankfurter_usdmxn/usdmxn.json
-2026-12-07,Union de Comerciantes de La Paz,20.5,True,Norte,interp/mediana_region,19.829,0,,,,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,"Central de Abasto de La Laguna, Torreon",21.0,False,Norte,observado,19.8451,10,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Centro Comercial Agropecuario de Aguascalientes,23.68,False,Centro-Norte,observado,19.8451,5,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Centro de Abasto de San Luis Potosi,20.26,False,Centro-Norte,observado,19.8451,5,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Centro de Distribucion y Abasto de Gomez Palacio,21.5,False,Norte,observado,19.8451,15,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Centros de distribucion de Colima,21.5,False,Occidente,observado,19.8451,2,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Mercado Felipe Angeles de Guadalajara,14.5,False,Occidente,observado,19.8451,5,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Mercado de Abasto Estrella de San Nicolas de los Garza,16.0,False,Norte,observado,19.8451,5,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Mercado de Abasto Francisco I. Madero de Hermosillo,20.0,False,Norte,observado,19.8451,5,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Mercado de Abasto de Guadalajara,23.33,False,Occidente,observado,19.8451,5,2026-12.csv,2026-12-12T11:45:48+00:00,2026-12-12T11:45:48+00:00,bronce/frankfurter_usdmxn/usdmxn.json
+2026-12-07,Union de Comerciantes de La Paz,20.5,True,Norte,interp/mediana_region,19.8451,0,,,,bronce/frankfurter_usdmxn/usdmxn.json
