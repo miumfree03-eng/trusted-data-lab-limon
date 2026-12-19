@@ -2,7 +2,7 @@
  "amount": 1.0,
  "base": "USD",
  "start_date": "2021-12-31",
- "end_date": "2026-12-17",
+ "end_date": "2026-12-18",
  "rates": {
   "2021-12-31": {
    "MXN": 20.434
@@ -3816,8 +3816,11 @@
   },
   "2026-12-17": {
    "MXN": 19.8562
+  },
+  "2026-12-18": {
+   "MXN": 19.9888
   }
  },
- "_capturado_utc": "2026-12-18T01:18:04+00:00",
- "_fuente_url": "https://api.frankfurter.dev/v1/2022-01-01..2026-12-18?from=USD&to=MXN"
+ "_capturado_utc": "2026-12-19T01:04:25+00:00",
+ "_fuente_url": "https://api.frankfurter.dev/v1/2022-01-01..2026-12-19?from=USD&to=MXN"
 }
