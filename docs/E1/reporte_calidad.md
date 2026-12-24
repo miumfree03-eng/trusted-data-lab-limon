@@ -1,17 +1,17 @@
 # Reporte automático de calidad · E1
 
-Generado por `src/pipeline.py` el 2026-12-23T02:00:19+00:00 (UTC). No editar a mano: se regenera en cada corrida.
+Generado por `src/pipeline.py` el 2026-12-24T02:19:44+00:00 (UTC). No editar a mano: se regenera en cada corrida.
 
 ## Flujo de registros
 
 | Etapa | Registros |
 |---|---|
-| Bronce SNIIM (crudo) | 17,782 |
+| Bronce SNIIM (crudo) | 17,793 |
 | Rechazados al tipificar (fecha, número o duplicado) | 0 |
 | Rechazados por la puerta de calidad (Pandera) | 0 |
-| **Plata (válidos)** | **17,782** |
+| **Plata (válidos)** | **17,793** |
 | En cuarentena (esta corrida) | 0 |
-| Tipo de cambio: días hábiles publicados → días calendario | 1,274 → 1,818 (544 imputados por arrastre) |
+| Tipo de cambio: días hábiles publicados → días calendario | 1,275 → 1,819 (544 imputados por arrastre) |
 
 Los datos reales del SNIIM de esta corrida no tuvieron registros inválidos. Que la puerta sí detiene datos corruptos se comprueba en cada corrida con `tests/test_puerta_calidad.py`, que inyecta 8 registros dañados (fecha imposible, texto en precio, duplicado, mín > máx, frecuente fuera de rango, precio negativo, precio implausible y región desconocida) y verifica que los 8 lleguen a cuarentena con su motivo.
 
@@ -21,7 +21,7 @@ Los datos reales del SNIIM de esta corrida no tuvieron registros inválidos. Que
 - Prueba χ² de independencia (α = 0.05) entre faltar y **central**: p = 0.00e+00 (dependiente). Entre faltar y **temporada**: p = 0.066 (sin evidencia de dependencia).
 - Como la ausencia depende de una variable observada (la central), el mecanismo **no es MCAR**; se trata como **MAR** condicionado a la central; la temporada no explica los faltantes. No se descarta un componente **MNAR** (una central puede dejar de reportar cuando no le llega limón, lo que se relaciona con el precio); por eso se imputa solo en huecos cortos y se marca cada valor imputado.
 - **Selección de centrales para Oro:** se excluyen las que reportaron menos del 50% de las semanas (Central de Abasto de Aguascalientes, Central de Abasto Francisco Villa, Zona de Abasto de Mazatlan, Central de Abasto de Cd. Obregon, Mercado de Abasto de Zacatecas); imputarlas sería inventar casi toda su serie. Sus registros siguen en Plata.
-- **Imputación (capa Oro):** interpolación lineal dentro de la central para huecos de hasta 2 semanas; si sigue faltando, **mediana** de la misma semana en las centrales de su región. Se usa la mediana y no la media porque la distribución del precio tiene sesgo positivo (asimetría = 1.63). Resultado: 19 celdas imputadas de 2,600; 0 quedan sin dato marcadas como `sin_dato`.
+- **Imputación (capa Oro):** interpolación lineal dentro de la central para huecos de hasta 2 semanas; si sigue faltando, **mediana** de la misma semana en las centrales de su región. Se usa la mediana y no la media porque la distribución del precio tiene sesgo positivo (asimetría = 1.64). Resultado: 19 celdas imputadas de 2,600; 0 quedan sin dato marcadas como `sin_dato`.
 - **Tipo de cambio:** los huecos son fines de semana y festivos del BCE, ajenos al precio del limón (MCAR respecto a la variable de interés); se arrastra el último valor publicado (*forward fill*), que es el tipo de cambio vigente.
 
 Centrales con más semanas sin reporte:
@@ -39,9 +39,9 @@ Centrales con más semanas sin reporte:
 
 | Método | Registros marcados | Uso |
 |---|---|---|
-| **Z robusto por mes** (mediana y MAD, umbral ±3.5) | **133** | **Tratamiento: winsorización al límite del mes** |
+| **Z robusto por mes** (mediana y MAD, umbral ±3.5) | **134** | **Tratamiento: winsorización al límite del mes** |
 | IQR global (1.5 × IQR) | 850 | Comparativo: marca la temporada alta completa como atípica |
-| Isolation Forest (precio, amplitud máx−mín, mes; contaminación 1 %) | 172 | Comparativo multivariado |
+| Isolation Forest (precio, amplitud máx−mín, mes; contaminación 1 %) | 171 | Comparativo multivariado |
 
 El valor original se conserva en `precio_frec_original` y la marca en `atipico_z`; ningún registro se elimina.
 
@@ -53,5 +53,5 @@ El valor original se conserva en `precio_frec_original` y la marca en `atipico_z
 
 ## Reducción
 
-- Plata: 17,782 registros diarios → Oro por central: 2,600 filas semana × central → Oro nacional: 260 semanas.
+- Plata: 17,793 registros diarios → Oro por central: 2,600 filas semana × central → Oro nacional: 260 semanas.
 - Selección de variables en Oro: se quitan la URL de origen, la hora de captura y el texto libre de observaciones (que siguen en Plata para trazabilidad).
