@@ -222,3 +222,7 @@ capturado_utc,fuente,periodo,registros,estado,detalle
 2027-01-01T02:32:37+00:00,sniim_limon,2027-01,0,ok,
 2027-01-01T02:32:41+00:00,frankfurter_usdmxn,2022-01-01..2027-01-01,1280,ok,
 2027-01-01T02:32:46+00:00,osm_centrales,catalogo,0,ok,
+2027-01-02T02:30:28+00:00,sniim_limon,2026-12,252,ok,
+2027-01-02T02:30:31+00:00,sniim_limon,2027-01,0,ok,
+2027-01-02T02:30:35+00:00,frankfurter_usdmxn,2022-01-01..2027-01-02,1280,ok,
+2027-01-02T02:30:42+00:00,osm_centrales,catalogo,0,ok,

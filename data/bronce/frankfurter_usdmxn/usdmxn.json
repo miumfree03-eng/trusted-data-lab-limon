@@ -3845,6 +3845,6 @@
    "MXN": 20.03
   }
  },
- "_capturado_utc": "2027-01-01T02:32:41+00:00",
- "_fuente_url": "https://api.frankfurter.dev/v1/2022-01-01..2027-01-01?from=USD&to=MXN"
+ "_capturado_utc": "2027-01-02T02:30:35+00:00",
+ "_fuente_url": "https://api.frankfurter.dev/v1/2022-01-01..2027-01-02?from=USD&to=MXN"
 }
